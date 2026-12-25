@@ -42,28 +42,8 @@ Le dépôt est public : ne jamais y mettre de numéro de téléphone, d'adresse,
 ## Avancement
 
 - [x] Étape 1 : ancienne version archivée (branche `archive/vite-2025`), branche `refonte` vidée
-- [ ] Étape 2 : créer le projet Next.js (commandes données à l'auteur, pas encore lancées)
-- [ ] Étape 3 : configurer l'export statique, puis premier commit du projet
+- [x] Étape 2 : projet Next.js créé, installé et vérifié en local
+- [x] Étape 3 : export statique configuré (`out/`), premier commit du projet
 - [ ] Étape 4 : palette, thème clair/sombre et mise en page de base
 - [ ] Étape 5 : sections, une par une
 - [ ] Étape 6 : déploiement sur GitHub Pages
-
-### Reprise de l'étape 2
-
-À lancer une par une, à la racine du dépôt (PowerShell) :
-
-```powershell
-npx create-next-app@latest portfolio --ts --tailwind --eslint --app --src-dir --import-alias "@/*" --use-npm --skip-install --disable-git --yes
-Get-ChildItem portfolio -Force | Move-Item -Destination .
-Remove-Item portfolio
-npm install
-npm run dev
-```
-
-Le sous-dossier est nécessaire : npm refuse les majuscules dans le nom du projet, et `create-next-app`
-refuse un dossier qui contient déjà `CLAUDE.md`. Vérifier ensuite que `http://localhost:3000` s'affiche.
-
-Question de compréhension en attente : sans le commit sur la branche d'archive, qu'aurait-on perdu de
-`src/main.ts` (modifié mais déjà suivi) et de `components/Header.ts` (jamais suivi) ?
-
-Supprimer cette partie « Reprise » une fois l'étape 2 terminée.
