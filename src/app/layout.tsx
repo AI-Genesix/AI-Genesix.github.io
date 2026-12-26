@@ -17,12 +17,26 @@ export const metadata: Metadata = {
   description: "En recherche d'un CDI dans le développement informatique, ayant déjà développé des sites et des logiciels / applications avec Next.js, PHP, Python",
 };
 
+const themeScript = `
+  (function () {
+    try {
+      const saved = localStorage.getItem("theme");
+      const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = saved ?? system;
+    } catch {}
+  })();
+`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="fr"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{__html: themeScript}} />
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
