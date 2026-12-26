@@ -26,14 +26,17 @@ Le site est en français et sera hébergé sur GitHub Pages.
 - Rouge en accent. Pas de petit texte blanc sur `#FF1616` (contraste d'environ 3,9:1) : utiliser `#BB1818`.
 - Respecter `prefers-reduced-motion` pour toutes les animations.
 
-## Sections prévues
+## Pages et sections prévues
+
+Page principale (`/`), une seule page qui défile :
 
 1. Accueil
 2. Projets freelance
 3. Expériences
 4. Compétences et formations
-5. TCG Pokémon (section importante ; ne pas utiliser de visuels officiels)
-6. Contact
+5. Contact
+
+Page à part (`/tcg`), nettement séparée du reste : TCG Pokémon (importante ; ne pas utiliser de visuels officiels).
 
 ## Confidentialité
 
