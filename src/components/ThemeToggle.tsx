@@ -10,7 +10,7 @@ export default function ThemeToggle() {
 
     return (
         <button type="button" onClick={toggleTheme} className="text-accent">
-            Changer de thème
+            Thème
         </button>
     );
 }
