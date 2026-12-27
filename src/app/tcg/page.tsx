@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function TcgPage() {
     return (
-        <main>
+        <main className="flex-1">
             <h1>TCG</h1>
         </main>
     )

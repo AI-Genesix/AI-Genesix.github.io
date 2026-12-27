@@ -47,6 +47,6 @@ Le dépôt est public : ne jamais y mettre de numéro de téléphone, d'adresse,
 - [x] Étape 1 : ancienne version archivée (branche `archive/vite-2025`), branche `refonte` vidée
 - [x] Étape 2 : projet Next.js créé, installé et vérifié en local
 - [x] Étape 3 : export statique configuré (`out/`), premier commit du projet
-- [ ] Étape 4 : palette, thème clair/sombre et mise en page de base
+- [x] Étape 4 : palette, thème clair/sombre et mise en page de base
 - [ ] Étape 5 : sections, une par une
 - [ ] Étape 6 : déploiement sur GitHub Pages
